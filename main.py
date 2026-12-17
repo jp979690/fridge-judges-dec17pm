@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Revision: character cap re-checked before submission.
 """Entry for What Your Smart Fridge Judges You For at 2 AM.
 
 One sentence, as a smart fridge would send it to the family
